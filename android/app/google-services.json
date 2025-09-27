@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89857046553",
+    "project_id": "flash-card-flutter-5c47d",
+    "storage_bucket": "flash-card-flutter-5c47d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89857046553:android:7986e9fc8a8c6c44721288",
+        "android_client_info": {
+          "package_name": "com.vunguyencuong.tutorial_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGQGyKIFZn29gf3YhVOccq4bUdvL0kgtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
